@@ -1,0 +1,4 @@
+node_modules/
+server/maanglo.db*
+client/dist/
+.env
